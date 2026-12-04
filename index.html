@@ -1,6 +1,20 @@
 <!doctype html>
 <html lang="es">
   <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-R1YGYQJTZL"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-R1YGYQJTZL");
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Rutas de Naturaleza</title>
@@ -52,4 +66,23 @@
             src="img/ruta3.webp"
             alt="Foto de la ruta 3"
             width="600"
-            height="
+            height="400"
+            loading="lazy"
+          />
+          <h3>Ruta 3 · Nivel difícil</h3>
+        </article>
+      </div>
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Qué debo llevar?</summary>
+        <p>Agua, protector solar, una casaca y zapatillas cómodas.</p>
+      </details>
+    </main>
+    <footer>
+      <a href="https://www.openstreetmap.org" target="_blank">
+        Planifica tu ruta en OpenStreetMap
+      </a>
+      <p>TECSUP - Diseño y Desarrollo de Software</p>
+    </footer>
+  </body>
+</html>
